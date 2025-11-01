@@ -1,0 +1,22 @@
+table,tr,td,th{
+    border: 1px solid black;
+    border-collapse: collapse;
+    width: 900px;
+    height: 40px;
+    font-size: 24px;
+}
+
+.qizil{
+    background-color: red;
+}
+.yashil{
+    background-color: green;
+}
+.sariq{
+    background-color: yellow;
+}
+caption{
+    background-color: aqua;
+    font-size: 30px;
+    border: 2px solid red;
+}
